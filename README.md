@@ -1,3 +1,3 @@
-# AoC2024
+# AoC2026
 
-My solutions/attempts at advent of code 2024
+My solutions/attempts at advent of code 2026
