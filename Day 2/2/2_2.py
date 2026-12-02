@@ -41,7 +41,7 @@ for i in range(total_ys):
 for i in range(total_os):
    prog2 += "o"
 
-
+tmp = total_rs*6 + 5 + 6*(total_vs-1) + 4 + 6*(total_gs-1) + 5 + 6*(total_ys-1) + 5 + 6*(total_os-1) # figured out a cheat
 print(prog2)
 
 def moveforward(curPos, instr):
@@ -62,4 +62,5 @@ for instr in prog2:
   pos = instr
 
 print(total)
+print(tmp)
 
